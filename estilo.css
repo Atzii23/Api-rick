@@ -1,0 +1,38 @@
+/*Selector universal, hace que lo que esta dentro del cuadrado afecte
+las demas etiquetas de la pagina*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+h1{
+    text-align: center;
+}
+ 
+main {
+    display: grid;
+    
+    /*divide el espacio del contenedor principal en tres columnas iguales
+    como un anuario escolar*/
+
+    grid-template-columns: 1fr 1fr 1fr;
+    /*fr significa fracción (fractional unit).*/
+
+    gap: 10px;/*Es el espacio que tiene entre las celdas de la cuadricula*/
+
+}
+ 
+.imag_container{
+    display: flex;
+}
+ 
+.imag_container img {
+    width: 100%;
+}
+
+article{
+    padding: 10px;
+    box-shadow: 0px 0px 1px #000;
+    /*hace una sombra sutil al rededor del articulo, haciendo que tenga relieve*/
+}
